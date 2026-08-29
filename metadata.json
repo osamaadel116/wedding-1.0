@@ -1,0 +1,8 @@
+{
+  "name": "Remix Wedding Invitation Website",
+  "description": "An elegant, customizable digital wedding invitation microsite with watercolor floral themes, interactive cover, countdown, background music, and RSVP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

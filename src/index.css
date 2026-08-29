@@ -1,0 +1,156 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-serif: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
+    --font-script: 'Great Vibes', 'Alex Brush', 'Parisienne', cursive;
+    --font-display: 'Playfair Display', 'Cormorant Garamond', serif;
+    --font-sans: 'Montserrat', system-ui, -apple-system, sans-serif;
+  }
+
+  /* Blush Watercolor Theme Colors */
+  .theme-blush {
+    --bg-primary: #fdf8f5;
+    --bg-secondary: #fbf0ea;
+    --bg-card: #ffffff;
+    --bg-accent: #f7e1d7;
+    --text-primary: #4a3434;
+    --text-secondary: #7e5e5e;
+    --text-muted: #9e8383;
+    --accent-gold: #c5a059;
+    --accent-rose: #d88a8a;
+    --accent-dusty: #c07a83;
+    --border-color: #eedacf;
+    --card-shadow: 0 10px 30px -10px rgba(138, 90, 90, 0.12);
+  }
+
+  /* Ivory Sage Floral Theme Colors */
+  .theme-ivorySage {
+    --bg-primary: #faf9f5;
+    --bg-secondary: #f1f4ed;
+    --bg-card: #ffffff;
+    --bg-accent: #e3ebe0;
+    --text-primary: #283629;
+    --text-secondary: #4a5d4c;
+    --text-muted: #6f8071;
+    --accent-gold: #bfa15f;
+    --accent-rose: #5f7a61;
+    --accent-dusty: #405844;
+    --border-color: #dce5d9;
+    --card-shadow: 0 10px 30px -10px rgba(50, 75, 55, 0.12);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+  }
+}
+
+/* Custom Font utility classes */
+.font-script {
+  font-family: var(--font-script), 'Great Vibes', cursive;
+}
+
+.font-invitation-script {
+  font-family: 'Alex Brush', 'Parisienne', 'Pinyon Script', cursive;
+}
+
+.font-arabic {
+  font-family: 'Scheherazade New', 'Amiri', 'Traditional Arabic', serif;
+}
+
+.font-cinzel {
+  font-family: 'Cinzel', 'Playfair Display', serif;
+}
+
+.font-serif-display {
+  font-family: var(--font-serif), 'Playfair Display', serif;
+}
+
+.font-serif-body {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+/* Vinyl rotation animation */
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 12s linear infinite;
+}
+
+.animate-spin-disc {
+  animation: spin-slow 6s linear infinite;
+}
+
+/* Gentle swaying animation for foliage */
+@keyframes gentle-sway {
+  0%, 100% {
+    transform: rotate(0deg) scale(1);
+  }
+  50% {
+    transform: rotate(2deg) scale(1.02);
+  }
+}
+
+.animate-gentle-sway {
+  animation: gentle-sway 6s ease-in-out infinite;
+}
+
+/* Floating animation */
+@keyframes float-soft {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.animate-float {
+  animation: float-soft 4s ease-in-out infinite;
+}
+
+/* Shimmer effect for gold accents */
+@keyframes gold-shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #a67c2e 0%, #e5c378 40%, #c49a45 70%, #8c631e 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-border {
+  border-image: linear-gradient(135deg, #d4af37, #f3e5ab, #aa7c11) 1;
+}
+
+/* Custom delicate scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.03);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(197, 160, 89, 0.4);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(197, 160, 89, 0.7);
+}
